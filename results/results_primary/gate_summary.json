@@ -1,0 +1,203 @@
+{
+  "commits": [
+    "27d7f4d5a9ba5827b51c1dbbf27b70964654262f"
+  ],
+  "dirty_headers": [],
+  "gate_triggered": [
+    [
+      "madnlp_gpu__stack64-tol1e-08__stacked",
+      100.0,
+      192,
+      192
+    ]
+  ],
+  "arms": {
+    "arcwake__fp64-b128-tol1e-08__batch": {
+      "n": 768,
+      "rep_ok": 765,
+      "ver_tight": 768,
+      "ver_loose": 768,
+      "rep_not_ver_tight": 0,
+      "rep_not_ver_loose": 0,
+      "max_viol_all": 9.344826690238506e-09,
+      "max_viol_rep_ok": 9.344826690238506e-09,
+      "non_finite": 0
+    },
+    "arcwake__fp64-b173-tol1e-08__batch": {
+      "n": 519,
+      "rep_ok": 519,
+      "ver_tight": 519,
+      "ver_loose": 519,
+      "rep_not_ver_tight": 0,
+      "rep_not_ver_loose": 0,
+      "max_viol_all": 2.7446107053741287e-09,
+      "max_viol_rep_ok": 2.7446107053741287e-09,
+      "non_finite": 0
+    },
+    "arcwake__fp64-b256-tol1e-08__batch": {
+      "n": 2304,
+      "rep_ok": 2289,
+      "ver_tight": 2304,
+      "ver_loose": 2304,
+      "rep_not_ver_tight": 0,
+      "rep_not_ver_loose": 0,
+      "max_viol_all": 9.47527037387097e-09,
+      "max_viol_rep_ok": 9.47527037387097e-09,
+      "non_finite": 0
+    },
+    "arcwake__fp64-b64-tol1e-08__batch": {
+      "n": 384,
+      "rep_ok": 384,
+      "ver_tight": 384,
+      "ver_loose": 384,
+      "rep_not_ver_tight": 0,
+      "rep_not_ver_loose": 0,
+      "max_viol_all": 5.549714826580399e-09,
+      "max_viol_rep_ok": 5.549714826580399e-09,
+      "non_finite": 0
+    },
+    "arcwake__fp64-tol1e-08__sequential": {
+      "n": 12,
+      "rep_ok": 12,
+      "ver_tight": 12,
+      "ver_loose": 12,
+      "rep_not_ver_tight": 0,
+      "rep_not_ver_loose": 0,
+      "max_viol_all": 7.588957240400873e-10,
+      "max_viol_rep_ok": 7.588957240400873e-10,
+      "non_finite": 0
+    },
+    "ipopt_exa__tol1e-08__sequential": {
+      "n": 3987,
+      "rep_ok": 3987,
+      "ver_tight": 3987,
+      "ver_loose": 3987,
+      "rep_not_ver_tight": 0,
+      "rep_not_ver_loose": 0,
+      "max_viol_all": 1.4029826544970092e-07,
+      "max_viol_rep_ok": 1.4029826544970092e-07,
+      "non_finite": 0
+    },
+    "ipopt_exa__tol1e-08__parallel": {
+      "n": 3975,
+      "rep_ok": 3975,
+      "ver_tight": 3975,
+      "ver_loose": 3975,
+      "rep_not_ver_tight": 0,
+      "rep_not_ver_loose": 0,
+      "max_viol_all": 1.4029826544970092e-07,
+      "max_viol_rep_ok": 1.4029826544970092e-07,
+      "non_finite": 0
+    },
+    "madnlp_cpu__tol1e-08__sequential": {
+      "n": 3987,
+      "rep_ok": 3987,
+      "ver_tight": 3987,
+      "ver_loose": 3987,
+      "rep_not_ver_tight": 0,
+      "rep_not_ver_loose": 0,
+      "max_viol_all": 1.402978675457689e-07,
+      "max_viol_rep_ok": 1.402978675457689e-07,
+      "non_finite": 0
+    },
+    "madnlp_gpu__condensed-stack128-tol1e-08__stacked": {
+      "n": 384,
+      "rep_ok": 384,
+      "ver_tight": 384,
+      "ver_loose": 384,
+      "rep_not_ver_tight": 0,
+      "rep_not_ver_loose": 0,
+      "max_viol_all": 1.3540543442047692e-07,
+      "max_viol_rep_ok": 1.3540543442047692e-07,
+      "non_finite": 0
+    },
+    "madnlp_gpu__condensed-stack256-tol1e-08__stacked": {
+      "n": 1536,
+      "rep_ok": 1536,
+      "ver_tight": 1536,
+      "ver_loose": 1536,
+      "rep_not_ver_tight": 0,
+      "rep_not_ver_loose": 0,
+      "max_viol_all": 8.887590219330832e-08,
+      "max_viol_rep_ok": 8.887590219330832e-08,
+      "non_finite": 0
+    },
+    "madnlp_gpu__condensed-stack64-tol1e-08__stacked": {
+      "n": 192,
+      "rep_ok": 192,
+      "ver_tight": 192,
+      "ver_loose": 192,
+      "rep_not_ver_tight": 0,
+      "rep_not_ver_loose": 0,
+      "max_viol_all": 1.4029827610784196e-07,
+      "max_viol_rep_ok": 1.4029827610784196e-07,
+      "non_finite": 0
+    },
+    "madnlp_gpu__condensed-tol1e-08__sequential": {
+      "n": 3987,
+      "rep_ok": 3987,
+      "ver_tight": 3987,
+      "ver_loose": 3987,
+      "rep_not_ver_tight": 0,
+      "rep_not_ver_loose": 0,
+      "max_viol_all": 1.4031975581474398e-07,
+      "max_viol_rep_ok": 1.4031975581474398e-07,
+      "non_finite": 0
+    },
+    "madnlp_gpu__stack128-tol1e-08__stacked": {
+      "n": 384,
+      "rep_ok": 384,
+      "ver_tight": 384,
+      "ver_loose": 384,
+      "rep_not_ver_tight": 0,
+      "rep_not_ver_loose": 0,
+      "max_viol_all": 1.3529058939809602e-07,
+      "max_viol_rep_ok": 1.3529058939809602e-07,
+      "non_finite": 0
+    },
+    "madnlp_gpu__stack256-tol1e-08__stacked": {
+      "n": 1536,
+      "rep_ok": 1536,
+      "ver_tight": 1536,
+      "ver_loose": 1536,
+      "rep_not_ver_tight": 0,
+      "rep_not_ver_loose": 0,
+      "max_viol_all": 8.881724511411448e-08,
+      "max_viol_rep_ok": 8.881724511411448e-08,
+      "non_finite": 0
+    },
+    "madnlp_gpu__stack64-tol1e-08__stacked": {
+      "n": 192,
+      "rep_ok": 0,
+      "ver_tight": 0,
+      "ver_loose": 0,
+      "rep_not_ver_tight": 0,
+      "rep_not_ver_loose": 0,
+      "max_viol_all": 58.28723985291626,
+      "max_viol_rep_ok": 0.0,
+      "non_finite": 0
+    },
+    "madnlp_gpu__tol1e-08__sequential": {
+      "n": 3987,
+      "rep_ok": 3987,
+      "ver_tight": 3987,
+      "ver_loose": 3987,
+      "rep_not_ver_tight": 0,
+      "rep_not_ver_loose": 0,
+      "max_viol_all": 1.4031975581474398e-07,
+      "max_viol_rep_ok": 1.4031975581474398e-07,
+      "non_finite": 0
+    },
+    "powermodels_ipopt__tol1e-08__sequential": {
+      "n": 12,
+      "rep_ok": 12,
+      "ver_tight": 12,
+      "ver_loose": 12,
+      "rep_not_ver_tight": 0,
+      "rep_not_ver_loose": 0,
+      "max_viol_all": 1.4025972028264277e-07,
+      "max_viol_rep_ok": 1.4025972028264277e-07,
+      "non_finite": 0
+    }
+  }
+}

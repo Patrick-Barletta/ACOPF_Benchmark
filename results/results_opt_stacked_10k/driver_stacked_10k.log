@@ -1,0 +1,474 @@
+[2026-12-18T11:41:07Z] START madnlp_gpu_stacked 10k ch4 r0
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 106  setup 0.10s  solve 10.62s  (0.377 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 144  setup 0.09s  solve 14.81s  (0.27 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 140  setup 0.04s  solve 15.38s  (0.26 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 123  setup 0.05s  solve 11.66s  (0.343 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 120  setup 0.06s  solve 10.60s  (0.377 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 112  setup 0.05s  solve 10.45s  (0.383 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 105  setup 0.04s  solve 9.75s  (0.41 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 113  setup 0.10s  solve 10.78s  (0.371 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 119  setup 0.07s  solve 11.83s  (0.338 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 115  setup 0.07s  solve 11.17s  (0.358 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 114  setup 0.05s  solve 11.69s  (0.342 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 131  setup 0.05s  solve 12.75s  (0.314 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 117  setup 0.04s  solve 11.45s  (0.349 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 112  setup 0.04s  solve 10.81s  (0.37 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 117  setup 0.06s  solve 12.62s  (0.317 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 122  setup 0.04s  solve 11.65s  (0.343 scenarios/s)
+[VRAM] madnlp_gpu_stacked 10k ch4 r0: rc=0 wall=257.02s peak_total=18310 MiB (17.88 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T11:45:36Z] OK    madnlp_gpu_stacked 10k ch4 r0
+[2026-12-18T11:45:36Z] START madnlp_gpu_stacked_cond 10k ch4 r0
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 125  setup 0.08s  solve 7.52s  (0.532 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 90  setup 0.05s  solve 4.87s  (0.822 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 181  setup 0.08s  solve 8.25s  (0.485 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 91  setup 0.06s  solve 4.87s  (0.821 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 80  setup 0.08s  solve 4.76s  (0.84 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 121  setup 0.06s  solve 7.08s  (0.565 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 92  setup 0.06s  solve 4.92s  (0.813 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 88  setup 0.07s  solve 4.58s  (0.873 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 88  setup 0.05s  solve 4.80s  (0.833 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 92  setup 0.06s  solve 5.10s  (0.784 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 89  setup 0.05s  solve 4.90s  (0.816 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 88  setup 0.05s  solve 4.69s  (0.853 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 91  setup 0.05s  solve 4.67s  (0.857 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 87  setup 0.05s  solve 5.01s  (0.799 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 97  setup 0.07s  solve 5.26s  (0.76 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 88  setup 0.05s  solve 4.65s  (0.861 scenarios/s)
+[VRAM] madnlp_gpu_stacked_cond 10k ch4 r0: rc=0 wall=155.75s peak_total=18478 MiB (18.04 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T11:48:18Z] OK    madnlp_gpu_stacked_cond 10k ch4 r0
+[2026-12-18T11:48:18Z] START madnlp_gpu_stacked 10k ch4 r1
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 106  setup 0.07s  solve 11.21s  (0.357 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 133  setup 0.09s  solve 13.69s  (0.292 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 141  setup 0.05s  solve 14.12s  (0.283 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 123  setup 0.05s  solve 10.79s  (0.371 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 120  setup 0.05s  solve 10.78s  (0.371 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 121  setup 0.05s  solve 11.02s  (0.363 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 105  setup 0.05s  solve 9.75s  (0.41 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 113  setup 0.05s  solve 10.00s  (0.4 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 119  setup 0.04s  solve 11.26s  (0.355 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 115  setup 0.04s  solve 9.98s  (0.401 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 114  setup 0.04s  solve 10.76s  (0.372 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 131  setup 0.06s  solve 12.68s  (0.315 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 117  setup 0.04s  solve 10.80s  (0.37 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 112  setup 0.07s  solve 10.23s  (0.391 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 117  setup 0.05s  solve 11.58s  (0.346 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 119  setup 0.05s  solve 11.07s  (0.361 scenarios/s)
+[VRAM] madnlp_gpu_stacked 10k ch4 r1: rc=0 wall=246.39s peak_total=16081 MiB (15.70 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T11:52:35Z] OK    madnlp_gpu_stacked 10k ch4 r1
+[2026-12-18T11:52:35Z] START madnlp_gpu_stacked_cond 10k ch4 r1
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 175  setup 0.09s  solve 7.57s  (0.528 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 93  setup 0.06s  solve 5.43s  (0.737 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 176  setup 0.05s  solve 8.85s  (0.452 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 91  setup 0.05s  solve 4.77s  (0.838 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 80  setup 0.05s  solve 4.31s  (0.928 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 94  setup 0.05s  solve 5.38s  (0.744 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 91  setup 0.05s  solve 4.69s  (0.853 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 89  setup 0.05s  solve 4.58s  (0.873 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 88  setup 0.09s  solve 4.76s  (0.841 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 92  setup 0.05s  solve 4.71s  (0.85 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 89  setup 0.05s  solve 4.49s  (0.891 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 88  setup 0.06s  solve 4.54s  (0.882 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 91  setup 0.05s  solve 4.68s  (0.855 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 88  setup 0.05s  solve 4.80s  (0.834 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 94  setup 0.05s  solve 5.00s  (0.799 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 88  setup 0.05s  solve 4.71s  (0.849 scenarios/s)
+[VRAM] madnlp_gpu_stacked_cond 10k ch4 r1: rc=0 wall=151.40s peak_total=18373 MiB (17.94 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T11:55:13Z] OK    madnlp_gpu_stacked_cond 10k ch4 r1
+[2026-12-18T11:55:13Z] START madnlp_gpu_stacked 10k ch4 r2
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 106  setup 0.09s  solve 10.99s  (0.364 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 145  setup 0.05s  solve 14.81s  (0.27 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 140  setup 0.04s  solve 15.12s  (0.265 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 123  setup 0.05s  solve 14.83s  (0.27 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 120  setup 0.05s  solve 13.97s  (0.286 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 121  setup 0.08s  solve 14.48s  (0.276 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 105  setup 0.08s  solve 10.43s  (0.383 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 113  setup 0.09s  solve 10.68s  (0.375 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 118  setup 0.06s  solve 12.10s  (0.331 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 115  setup 0.05s  solve 12.39s  (0.323 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 114  setup 0.04s  solve 11.37s  (0.352 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 131  setup 0.05s  solve 15.09s  (0.265 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 117  setup 0.05s  solve 12.06s  (0.332 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 112  setup 0.05s  solve 10.70s  (0.374 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 117  setup 0.04s  solve 11.34s  (0.353 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 120  setup 0.05s  solve 11.54s  (0.347 scenarios/s)
+[VRAM] madnlp_gpu_stacked 10k ch4 r2: rc=0 wall=271.64s peak_total=17537 MiB (17.13 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T11:59:57Z] OK    madnlp_gpu_stacked 10k ch4 r2
+[2026-12-18T11:59:57Z] START madnlp_gpu_stacked_cond 10k ch4 r2
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 123  setup 0.08s  solve 7.35s  (0.544 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 91  setup 0.09s  solve 5.32s  (0.751 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 176  setup 0.10s  solve 8.50s  (0.471 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 91  setup 0.08s  solve 5.26s  (0.76 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 80  setup 0.09s  solve 6.20s  (0.646 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 121  setup 0.06s  solve 7.80s  (0.513 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 91  setup 0.05s  solve 6.30s  (0.635 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 86  setup 0.06s  solve 5.52s  (0.724 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 88  setup 0.08s  solve 5.63s  (0.711 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 92  setup 0.05s  solve 5.94s  (0.674 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 89  setup 0.05s  solve 5.65s  (0.708 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 89  setup 0.06s  solve 6.40s  (0.625 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 91  setup 0.07s  solve 6.41s  (0.624 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 88  setup 0.07s  solve 6.98s  (0.573 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 97  setup 0.06s  solve 6.46s  (0.62 scenarios/s)
+madnlp_gpu stacked 4 scenarios: SOLVE_SUCCEEDED  it 88  setup 0.05s  solve 6.10s  (0.656 scenarios/s)
+[VRAM] madnlp_gpu_stacked_cond 10k ch4 r2: rc=0 wall=171.99s peak_total=18478 MiB (18.04 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T12:02:56Z] OK    madnlp_gpu_stacked_cond 10k ch4 r2
+[2026-12-18T12:02:56Z] START madnlp_gpu_stacked 10k ch8 r0
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 146  setup 0.12s  solve 31.95s  (0.25 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 129  setup 0.16s  solve 27.63s  (0.29 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 123  setup 0.09s  solve 27.74s  (0.288 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 151  setup 0.09s  solve 34.99s  (0.229 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 111  setup 0.08s  solve 25.30s  (0.316 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 143  setup 0.11s  solve 34.03s  (0.235 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 171  setup 0.10s  solve 40.31s  (0.198 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 127  setup 0.09s  solve 29.62s  (0.27 scenarios/s)
+[VRAM] madnlp_gpu_stacked 10k ch8 r0: rc=0 wall=314.52s peak_total=19059 MiB (18.61 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T12:08:25Z] OK    madnlp_gpu_stacked 10k ch8 r0
+[2026-12-18T12:08:25Z] START madnlp_gpu_stacked_cond 10k ch8 r0
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 99  setup 0.13s  solve 10.94s  (0.731 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 94  setup 0.24s  solve 9.68s  (0.826 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 96  setup 0.09s  solve 9.73s  (0.822 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 92  setup 0.09s  solve 9.25s  (0.865 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 102  setup 0.09s  solve 10.21s  (0.784 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 96  setup 0.10s  solve 9.70s  (0.825 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 89  setup 0.08s  solve 10.26s  (0.78 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 170  setup 0.08s  solve 15.50s  (0.516 scenarios/s)
+[VRAM] madnlp_gpu_stacked_cond 10k ch8 r0: rc=0 wall=146.87s peak_total=18614 MiB (18.18 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T12:10:59Z] OK    madnlp_gpu_stacked_cond 10k ch8 r0
+[2026-12-18T12:10:59Z] START madnlp_gpu_stacked 10k ch8 r1
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 150  setup 0.13s  solve 34.04s  (0.235 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 128  setup 0.16s  solve 30.36s  (0.263 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 123  setup 0.12s  solve 27.47s  (0.291 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 153  setup 0.09s  solve 35.01s  (0.229 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 111  setup 0.12s  solve 24.13s  (0.332 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 139  setup 0.10s  solve 34.83s  (0.23 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 171  setup 0.10s  solve 40.95s  (0.195 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 114  setup 0.11s  solve 26.41s  (0.303 scenarios/s)
+[VRAM] madnlp_gpu_stacked 10k ch8 r1: rc=0 wall=316.77s peak_total=18807 MiB (18.37 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T12:16:29Z] OK    madnlp_gpu_stacked 10k ch8 r1
+[2026-12-18T12:16:29Z] START madnlp_gpu_stacked_cond 10k ch8 r1
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 99  setup 0.13s  solve 10.73s  (0.746 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 94  setup 0.12s  solve 11.15s  (0.717 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 99  setup 0.09s  solve 10.33s  (0.775 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 101  setup 0.08s  solve 10.84s  (0.738 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 94  setup 0.09s  solve 11.66s  (0.686 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 94  setup 0.08s  solve 9.31s  (0.859 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 389  setup 0.09s  solve 27.57s  (0.29 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 170  setup 0.08s  solve 15.64s  (0.512 scenarios/s)
+[VRAM] madnlp_gpu_stacked_cond 10k ch8 r1: rc=0 wall=172.16s peak_total=18616 MiB (18.18 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T12:19:29Z] OK    madnlp_gpu_stacked_cond 10k ch8 r1
+[2026-12-18T12:19:29Z] START madnlp_gpu_stacked 10k ch8 r2
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 150  setup 0.15s  solve 35.28s  (0.227 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 128  setup 0.12s  solve 28.35s  (0.282 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 123  setup 0.09s  solve 30.07s  (0.266 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 150  setup 0.13s  solve 36.32s  (0.22 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 111  setup 0.10s  solve 27.09s  (0.295 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 143  setup 0.12s  solve 34.69s  (0.231 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 168  setup 0.08s  solve 39.78s  (0.201 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 118  setup 0.12s  solve 27.11s  (0.295 scenarios/s)
+[VRAM] madnlp_gpu_stacked 10k ch8 r2: rc=0 wall=321.29s peak_total=18826 MiB (18.38 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T12:25:05Z] OK    madnlp_gpu_stacked 10k ch8 r2
+[2026-12-18T12:25:05Z] START madnlp_gpu_stacked_cond 10k ch8 r2
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 95  setup 0.17s  solve 10.36s  (0.772 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 104  setup 0.15s  solve 11.22s  (0.713 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 99  setup 0.12s  solve 10.00s  (0.8 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 101  setup 0.09s  solve 9.85s  (0.812 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 102  setup 0.09s  solve 13.84s  (0.578 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 96  setup 0.10s  solve 13.36s  (0.599 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 89  setup 0.09s  solve 10.60s  (0.754 scenarios/s)
+madnlp_gpu stacked 8 scenarios: SOLVE_SUCCEEDED  it 136  setup 0.10s  solve 13.03s  (0.614 scenarios/s)
+[VRAM] madnlp_gpu_stacked_cond 10k ch8 r2: rc=0 wall=156.46s peak_total=19250 MiB (18.80 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T12:27:48Z] OK    madnlp_gpu_stacked_cond 10k ch8 r2
+[2026-12-18T12:27:48Z] START madnlp_gpu_stacked 10k ch16 r0
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+madnlp_gpu stacked 16 scenarios: SOLVE_SUCCEEDED  it 137  setup 1.19s  solve 50.96s  (0.314 scenarios/s)
+madnlp_gpu stacked 16 scenarios: SOLVE_SUCCEEDED  it 127  setup 0.26s  solve 48.55s  (0.33 scenarios/s)
+madnlp_gpu stacked 16 scenarios: SOLVE_SUCCEEDED  it 120  setup 0.20s  solve 47.15s  (0.339 scenarios/s)
+madnlp_gpu stacked 16 scenarios: SOLVE_SUCCEEDED  it 130  setup 0.24s  solve 48.97s  (0.327 scenarios/s)
+[VRAM] madnlp_gpu_stacked 10k ch16 r0: rc=0 wall=255.95s peak_total=19330 MiB (18.88 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T12:32:14Z] OK    madnlp_gpu_stacked 10k ch16 r0
+[2026-12-18T12:32:14Z] START madnlp_gpu_stacked_cond 10k ch16 r0
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+madnlp_gpu stacked 16 scenarios: SOLVE_SUCCEEDED  it 101  setup 1.20s  solve 18.81s  (0.851 scenarios/s)
+madnlp_gpu stacked 16 scenarios: SOLVE_SUCCEEDED  it 100  setup 0.29s  solve 17.97s  (0.891 scenarios/s)
+madnlp_gpu stacked 16 scenarios: SOLVE_SUCCEEDED  it 101  setup 0.19s  solve 17.41s  (0.919 scenarios/s)
+madnlp_gpu stacked 16 scenarios: SOLVE_SUCCEEDED  it 116  setup 0.21s  solve 20.72s  (0.772 scenarios/s)
+[VRAM] madnlp_gpu_stacked_cond 10k ch16 r0: rc=0 wall=134.80s peak_total=19283 MiB (18.83 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T12:34:36Z] OK    madnlp_gpu_stacked_cond 10k ch16 r0
+[2026-12-18T12:34:36Z] START madnlp_gpu_stacked 10k ch16 r1
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+madnlp_gpu stacked 16 scenarios: SOLVE_SUCCEEDED  it 132  setup 1.17s  solve 49.85s  (0.321 scenarios/s)
+madnlp_gpu stacked 16 scenarios: SOLVE_SUCCEEDED  it 179  setup 0.26s  solve 76.42s  (0.209 scenarios/s)
+madnlp_gpu stacked 16 scenarios: SOLVE_SUCCEEDED  it 120  setup 0.30s  solve 46.83s  (0.342 scenarios/s)
+madnlp_gpu stacked 16 scenarios: SOLVE_SUCCEEDED  it 163  setup 0.19s  solve 72.08s  (0.222 scenarios/s)
+[VRAM] madnlp_gpu_stacked 10k ch16 r1: rc=0 wall=306.10s peak_total=19353 MiB (18.90 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T12:39:55Z] OK    madnlp_gpu_stacked 10k ch16 r1
+[2026-12-18T12:39:55Z] START madnlp_gpu_stacked_cond 10k ch16 r1
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+madnlp_gpu stacked 16 scenarios: SOLVE_SUCCEEDED  it 101  setup 1.21s  solve 18.83s  (0.85 scenarios/s)
+madnlp_gpu stacked 16 scenarios: SOLVE_SUCCEEDED  it 113  setup 0.34s  solve 22.69s  (0.705 scenarios/s)
+madnlp_gpu stacked 16 scenarios: SOLVE_SUCCEEDED  it 107  setup 0.28s  solve 19.36s  (0.827 scenarios/s)
+madnlp_gpu stacked 16 scenarios: SOLVE_SUCCEEDED  it 104  setup 0.21s  solve 19.05s  (0.84 scenarios/s)
+[VRAM] madnlp_gpu_stacked_cond 10k ch16 r1: rc=0 wall=141.95s peak_total=18961 MiB (18.52 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T12:42:24Z] OK    madnlp_gpu_stacked_cond 10k ch16 r1
+[2026-12-18T12:42:24Z] START madnlp_gpu_stacked 10k ch16 r2
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+madnlp_gpu stacked 16 scenarios: SOLVE_SUCCEEDED  it 137  setup 1.17s  solve 51.53s  (0.31 scenarios/s)
+madnlp_gpu stacked 16 scenarios: SOLVE_SUCCEEDED  it 127  setup 0.47s  solve 51.22s  (0.312 scenarios/s)
+madnlp_gpu stacked 16 scenarios: SOLVE_SUCCEEDED  it 120  setup 0.26s  solve 48.72s  (0.328 scenarios/s)
+madnlp_gpu stacked 16 scenarios: SOLVE_SUCCEEDED  it 130  setup 0.24s  solve 50.30s  (0.318 scenarios/s)
+[VRAM] madnlp_gpu_stacked 10k ch16 r2: rc=0 wall=264.37s peak_total=19331 MiB (18.88 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T12:47:00Z] OK    madnlp_gpu_stacked 10k ch16 r2
+[2026-12-18T12:47:00Z] START madnlp_gpu_stacked_cond 10k ch16 r2
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+madnlp_gpu stacked 16 scenarios: SOLVE_SUCCEEDED  it 100  setup 1.22s  solve 18.19s  (0.879 scenarios/s)
+madnlp_gpu stacked 16 scenarios: SOLVE_SUCCEEDED  it 113  setup 0.29s  solve 22.85s  (0.7 scenarios/s)
+madnlp_gpu stacked 16 scenarios: SOLVE_SUCCEEDED  it 101  setup 0.21s  solve 17.24s  (0.928 scenarios/s)
+madnlp_gpu stacked 16 scenarios: SOLVE_SUCCEEDED  it 116  setup 0.21s  solve 21.65s  (0.739 scenarios/s)
+[VRAM] madnlp_gpu_stacked_cond 10k ch16 r2: rc=0 wall=142.16s peak_total=21467 MiB (20.96 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T12:49:28Z] OK    madnlp_gpu_stacked_cond 10k ch16 r2
+[2026-12-18T12:49:28Z] START madnlp_gpu_stacked 10k ch32 r0
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+madnlp_gpu stacked 32 scenarios: SOLVE_SUCCEEDED  it 121  setup 1.42s  solve 100.55s  (0.318 scenarios/s)
+madnlp_gpu stacked 32 scenarios: SOLVE_SUCCEEDED  it 166  setup 0.85s  solve 139.81s  (0.229 scenarios/s)
+[VRAM] madnlp_gpu_stacked 10k ch32 r0: rc=0 wall=301.23s peak_total=20677 MiB (20.19 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T12:54:44Z] OK    madnlp_gpu_stacked 10k ch32 r0
+[2026-12-18T12:54:44Z] START madnlp_gpu_stacked_cond 10k ch32 r0
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+madnlp_gpu stacked 32 scenarios: SOLVE_SUCCEEDED  it 155  setup 1.87s  solve 51.46s  (0.622 scenarios/s)
+madnlp_gpu stacked 32 scenarios: SOLVE_SUCCEEDED  it 115  setup 0.74s  solve 40.26s  (0.795 scenarios/s)
+[VRAM] madnlp_gpu_stacked_cond 10k ch32 r0: rc=0 wall=152.55s peak_total=22107 MiB (21.59 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T12:57:23Z] OK    madnlp_gpu_stacked_cond 10k ch32 r0
+[2026-12-18T12:57:23Z] START madnlp_gpu_stacked 10k ch32 r1
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+madnlp_gpu stacked 32 scenarios: SOLVE_SUCCEEDED  it 121  setup 1.62s  solve 100.95s  (0.317 scenarios/s)
+madnlp_gpu stacked 32 scenarios: SOLVE_SUCCEEDED  it 165  setup 1.50s  solve 139.62s  (0.229 scenarios/s)
+[VRAM] madnlp_gpu_stacked 10k ch32 r1: rc=0 wall=302.69s peak_total=20721 MiB (20.24 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T13:02:39Z] OK    madnlp_gpu_stacked 10k ch32 r1
+[2026-12-18T13:02:39Z] START madnlp_gpu_stacked_cond 10k ch32 r1
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+madnlp_gpu stacked 32 scenarios: SOLVE_SUCCEEDED  it 121  setup 1.83s  solve 40.84s  (0.784 scenarios/s)
+madnlp_gpu stacked 32 scenarios: SOLVE_SUCCEEDED  it 144  setup 0.83s  solve 49.40s  (0.648 scenarios/s)
+[VRAM] madnlp_gpu_stacked_cond 10k ch32 r1: rc=0 wall=151.36s peak_total=21102 MiB (20.61 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T13:05:18Z] OK    madnlp_gpu_stacked_cond 10k ch32 r1
+[2026-12-18T13:05:18Z] START madnlp_gpu_stacked 10k ch32 r2
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+madnlp_gpu stacked 32 scenarios: SOLVE_SUCCEEDED  it 121  setup 1.70s  solve 99.75s  (0.321 scenarios/s)
+madnlp_gpu stacked 32 scenarios: SOLVE_SUCCEEDED  it 148  setup 0.73s  solve 125.74s  (0.255 scenarios/s)
+[VRAM] madnlp_gpu_stacked 10k ch32 r2: rc=0 wall=288.34s peak_total=20756 MiB (20.27 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T13:10:18Z] OK    madnlp_gpu_stacked 10k ch32 r2
+[2026-12-18T13:10:18Z] START madnlp_gpu_stacked_cond 10k ch32 r2
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+madnlp_gpu stacked 32 scenarios: SOLVE_SUCCEEDED  it 155  setup 1.54s  solve 52.12s  (0.614 scenarios/s)
+madnlp_gpu stacked 32 scenarios: SOLVE_SUCCEEDED  it 144  setup 1.16s  solve 48.02s  (0.666 scenarios/s)
+[VRAM] madnlp_gpu_stacked_cond 10k ch32 r2: rc=0 wall=162.04s peak_total=22038 MiB (21.52 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T13:13:09Z] OK    madnlp_gpu_stacked_cond 10k ch32 r2
+[2026-12-18T13:13:09Z] START madnlp_gpu_stacked_cond 10k ch64 r0
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+madnlp_gpu stacked 64 scenarios: SOLVE_SUCCEEDED  it 377  setup 3.44s  solve 263.58s  (0.243 scenarios/s)
+[VRAM] madnlp_gpu_stacked_cond 10k ch64 r0: rc=0 wall=323.28s peak_total=25872 MiB (25.27 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T13:18:46Z] OK    madnlp_gpu_stacked_cond 10k ch64 r0
+[2026-12-18T13:18:46Z] START madnlp_gpu_stacked_cond 10k ch64 r1
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+madnlp_gpu stacked 64 scenarios: MAXIMUM_WALLTIME_EXCEEDED  it 2050  setup 3.70s  solve 900.41s  (0.0711 scenarios/s)
+[VRAM] madnlp_gpu_stacked_cond 10k ch64 r1: rc=0 wall=962.50s peak_total=26125 MiB (25.51 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T13:35:30Z] OK    madnlp_gpu_stacked_cond 10k ch64 r1
+[2026-12-18T13:35:30Z] START madnlp_gpu_stacked_cond 10k ch64 r2
+[ Info: Loading matpower file
+[ Info: Loading matpower file
+madnlp_gpu stacked 64 scenarios: SOLVE_SUCCEEDED  it 142  setup 3.69s  solve 96.46s  (0.663 scenarios/s)
+[VRAM] madnlp_gpu_stacked_cond 10k ch64 r2: rc=0 wall=161.74s peak_total=25977 MiB (25.37 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T13:38:19Z] OK    madnlp_gpu_stacked_cond 10k ch64 r2

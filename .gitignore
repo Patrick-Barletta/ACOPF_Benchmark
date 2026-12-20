@@ -1,0 +1,15 @@
+# Downloaded source cases and generated instances (rebuilt by the scripts)
+cases_src/
+instances/*
+!instances/manifest.json
+
+# Local runs
+results_smoke/
+results_selftest/
+solutions/
+report.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/

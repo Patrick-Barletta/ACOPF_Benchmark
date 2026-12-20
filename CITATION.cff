@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this benchmark or its results, please cite it as below."
+title: "acopf-bench-v1: A Verified GPU AC-OPF Throughput Benchmark on Synthetic Grids up to 10,000 Buses"
+type: dataset
+authors:
+  - family-names: Barletta
+    given-names: Patrick
+    affiliation: "TierZero Solutions, Inc."
+version: "v1"
+date-released: "2026-12-19"
+license: CC-BY-4.0
+keywords:
+  - AC optimal power flow
+  - GPU
+  - benchmark
+  - MadNLP
+  - Ipopt
+  - ExaModels
+# TODO: add the preprint DOI once minted, e.g.
+# doi: 10.5281/zenodo.XXXXXXX

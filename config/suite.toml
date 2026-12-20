@@ -1,0 +1,46 @@
+# The suite's declared inputs. Changing anything here makes a new suite version:
+# bump `name` and `seed_string` together and regenerate the instances.
+
+[suite]
+name = "acopf-bench-v1"
+seed_string = "acopf-bench-v1"      # seeds are int(sha256(seed_string:case:workload)[:8], 16)
+angle_cap_deg = 60.0                # angle-difference limits left open in a source are written as +/- this
+load_global_range = [0.90, 1.03]    # W2: one factor per instance
+load_bus_range = [0.95, 1.05]       # W2: one factor per bus, multiplied with the global one
+
+# Acceptance thresholds of the neutral verifier, in per unit and radians.
+[tiers]
+tight = 1e-6
+loose = 1e-4
+obj_rel_tol = 1e-4                  # a verified solution must also be within this of the best verified objective
+
+# Source cases. Paths are relative to the suite root. `source_sha256` pins the file;
+# leave it empty to accept whatever is there and record its hash in the manifest.
+# The hashes below are of MATPOWER's master branch copies on 15 December 2026.
+[cases.ACTIVSg200]
+source = "cases_src/case_ACTIVSg200.m"
+source_sha256 = "579a07884b01e71a90a6ebf4cb28ef7c4a4f3f93032a9910de0f74903a54dd38"
+k_load = 256
+k_outage = 256
+k_load_x = 1024                     # Amendment 1: optional batch-scaling set; does not alter W1-W3
+
+[cases.ACTIVSg500]
+source = "cases_src/case_ACTIVSg500.m"
+source_sha256 = "8ca6d54ea5179eeb03fe29d7b645618e7a86338c172247e81687476660f6dcbe"
+k_load = 256
+k_outage = 256
+k_load_x = 1024
+
+[cases.ACTIVSg2000]
+source = "cases_src/case_ACTIVSg2000.m"
+source_sha256 = "8d00618de8fd10bf35a599f59d2deebfecd0d86e28fcff73219ad7c4ebab860b"
+k_load = 128
+k_outage = 128
+k_load_x = 1024
+
+[cases.ACTIVSg10k]
+source = "cases_src/case_ACTIVSg10k.m"
+source_sha256 = "ead10b25fecc4dcc02f88bacdfb3526fe8b8985b81f7e539c95abddb32575590"
+k_load = 64
+k_outage = 64
+k_load_x = 1024

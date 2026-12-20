@@ -1,0 +1,375 @@
+[2026-12-18T07:55:30Z] START arcwake W2x ACTIVSg200 b64 r0
+arcwake batch 0 (64 insts): t_wall=0.0271s (2360.87 inst/s) t_setup=0.0377s
+arcwake batch 1 (64 insts): t_wall=0.0338s (1894.88 inst/s) t_setup=0.0365s
+arcwake batch 2 (64 insts): t_wall=0.0262s (2442.00 inst/s) t_setup=0.0549s
+arcwake batch 3 (64 insts): t_wall=0.0292s (2192.94 inst/s) t_setup=0.0400s
+arcwake batch 4 (64 insts): t_wall=0.0318s (2013.38 inst/s) t_setup=0.0379s
+arcwake batch 5 (64 insts): t_wall=0.0280s (2287.15 inst/s) t_setup=0.0368s
+arcwake batch 6 (64 insts): t_wall=0.0371s (1726.78 inst/s) t_setup=0.0358s
+arcwake batch 7 (64 insts): t_wall=0.0329s (1943.14 inst/s) t_setup=0.0361s
+arcwake batch 8 (64 insts): t_wall=0.0281s (2280.55 inst/s) t_setup=0.0378s
+arcwake batch 9 (64 insts): t_wall=0.0273s (2343.67 inst/s) t_setup=0.0389s
+arcwake batch 10 (64 insts): t_wall=0.0303s (2109.44 inst/s) t_setup=0.0384s
+arcwake batch 11 (64 insts): t_wall=0.0326s (1962.02 inst/s) t_setup=0.0365s
+arcwake batch 12 (64 insts): t_wall=0.0352s (1817.27 inst/s) t_setup=0.0383s
+arcwake batch 13 (64 insts): t_wall=0.0269s (2378.91 inst/s) t_setup=0.0356s
+arcwake batch 14 (64 insts): t_wall=0.0268s (2388.17 inst/s) t_setup=0.0362s
+arcwake batch 15 (64 insts): t_wall=0.0269s (2376.56 inst/s) t_setup=0.0370s
+[VRAM] arcwake W2x ACTIVSg200 b64 r0: rc=0 wall=1.56s peak_total=2657 MiB (2.59 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T07:55:32Z] OK    arcwake W2x ACTIVSg200 b64 r0
+[2026-12-18T07:55:32Z] START arcwake W2x ACTIVSg200 b256 r0
+arcwake batch 0 (256 insts): t_wall=0.0387s (6623.22 inst/s) t_setup=0.1544s
+arcwake batch 1 (256 insts): t_wall=0.0488s (5242.00 inst/s) t_setup=0.1595s
+arcwake batch 2 (256 insts): t_wall=0.0390s (6562.50 inst/s) t_setup=0.1563s
+arcwake batch 3 (256 insts): t_wall=0.0449s (5706.33 inst/s) t_setup=0.1555s
+[VRAM] arcwake W2x ACTIVSg200 b256 r0: rc=0 wall=1.18s peak_total=2740 MiB (2.68 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T07:55:33Z] OK    arcwake W2x ACTIVSg200 b256 r0
+[2026-12-18T07:55:33Z] START arcwake W2x ACTIVSg200 b1024 r0
+arcwake batch 0 (1024 insts): t_wall=0.0860s (11908.68 inst/s) t_setup=0.6049s
+[VRAM] arcwake W2x ACTIVSg200 b1024 r0: rc=0 wall=1.06s peak_total=3051 MiB (2.98 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T07:55:35Z] OK    arcwake W2x ACTIVSg200 b1024 r0
+[2026-12-18T07:55:35Z] START arcwake W2x ACTIVSg500 b64 r0
+arcwake batch 0 (64 insts): t_wall=0.3350s (191.02 inst/s) t_setup=0.0899s
+arcwake batch 1 (64 insts): t_wall=0.2178s (293.89 inst/s) t_setup=0.0888s
+arcwake batch 2 (64 insts): t_wall=0.3654s (175.17 inst/s) t_setup=0.0904s
+arcwake batch 3 (64 insts): t_wall=0.3596s (177.96 inst/s) t_setup=0.0833s
+arcwake batch 4 (64 insts): t_wall=0.5244s (122.04 inst/s) t_setup=0.0865s
+arcwake batch 5 (64 insts): t_wall=0.2495s (256.48 inst/s) t_setup=0.0880s
+arcwake batch 6 (64 insts): t_wall=0.2143s (298.62 inst/s) t_setup=0.0833s
+arcwake batch 7 (64 insts): t_wall=0.3483s (183.76 inst/s) t_setup=0.0846s
+arcwake batch 8 (64 insts): t_wall=0.2273s (281.61 inst/s) t_setup=0.0874s
+arcwake batch 9 (64 insts): t_wall=0.2059s (310.86 inst/s) t_setup=0.0884s
+arcwake batch 10 (64 insts): t_wall=0.3975s (161.03 inst/s) t_setup=0.0832s
+arcwake batch 11 (64 insts): t_wall=0.3717s (172.17 inst/s) t_setup=0.0828s
+arcwake batch 12 (64 insts): t_wall=0.4625s (138.37 inst/s) t_setup=0.0840s
+arcwake batch 13 (64 insts): t_wall=0.2282s (280.40 inst/s) t_setup=0.0837s
+arcwake batch 14 (64 insts): t_wall=0.4399s (145.48 inst/s) t_setup=0.0948s
+arcwake batch 15 (64 insts): t_wall=0.3583s (178.63 inst/s) t_setup=0.0874s
+[VRAM] arcwake W2x ACTIVSg500 b64 r0: rc=0 wall=7.27s peak_total=2697 MiB (2.63 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T07:55:42Z] OK    arcwake W2x ACTIVSg500 b64 r0
+[2026-12-18T07:55:42Z] START arcwake W2x ACTIVSg500 b256 r0
+arcwake batch 0 (256 insts): t_wall=0.4781s (535.43 inst/s) t_setup=0.3558s
+arcwake batch 1 (256 insts): t_wall=0.6305s (406.03 inst/s) t_setup=0.3440s
+arcwake batch 2 (256 insts): t_wall=0.5324s (480.80 inst/s) t_setup=0.3453s
+arcwake batch 3 (256 insts): t_wall=0.5677s (450.96 inst/s) t_setup=0.3380s
+[VRAM] arcwake W2x ACTIVSg500 b256 r0: rc=0 wall=4.27s peak_total=2884 MiB (2.82 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T07:55:47Z] OK    arcwake W2x ACTIVSg500 b256 r0
+[2026-12-18T07:55:47Z] START arcwake W2x ACTIVSg500 b1024 r0
+arcwake batch 0 (1024 insts): t_wall=0.9957s (1028.41 inst/s) t_setup=1.4001s
+[VRAM] arcwake W2x ACTIVSg500 b1024 r0: rc=0 wall=2.94s peak_total=3595 MiB (3.51 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T07:55:50Z] OK    arcwake W2x ACTIVSg500 b1024 r0
+[2026-12-18T07:55:50Z] START arcwake W2x ACTIVSg2000 b64 r0
+arcwake batch 0 (64 insts): t_wall=0.3088s (207.24 inst/s) t_setup=0.4408s
+arcwake batch 1 (64 insts): t_wall=0.3175s (201.59 inst/s) t_setup=0.4308s
+arcwake batch 2 (64 insts): t_wall=0.3089s (207.21 inst/s) t_setup=0.4255s
+arcwake batch 3 (64 insts): t_wall=0.3231s (198.06 inst/s) t_setup=0.4224s
+arcwake batch 4 (64 insts): t_wall=0.3229s (198.20 inst/s) t_setup=0.4230s
+arcwake batch 5 (64 insts): t_wall=0.3246s (197.18 inst/s) t_setup=0.4276s
+arcwake batch 6 (64 insts): t_wall=0.3207s (199.57 inst/s) t_setup=0.4227s
+arcwake batch 7 (64 insts): t_wall=0.3210s (199.40 inst/s) t_setup=0.4202s
+arcwake batch 8 (64 insts): t_wall=0.3228s (198.27 inst/s) t_setup=0.4265s
+arcwake batch 9 (64 insts): t_wall=0.3190s (200.61 inst/s) t_setup=0.4205s
+arcwake batch 10 (64 insts): t_wall=0.3240s (197.51 inst/s) t_setup=0.4280s
+arcwake batch 11 (64 insts): t_wall=0.3163s (202.36 inst/s) t_setup=0.4205s
+arcwake batch 12 (64 insts): t_wall=0.3156s (202.81 inst/s) t_setup=0.4174s
+arcwake batch 13 (64 insts): t_wall=0.3202s (199.88 inst/s) t_setup=0.4220s
+arcwake batch 14 (64 insts): t_wall=0.3213s (199.21 inst/s) t_setup=0.4337s
+arcwake batch 15 (64 insts): t_wall=0.3288s (194.64 inst/s) t_setup=0.4249s
+[VRAM] arcwake W2x ACTIVSg2000 b64 r0: rc=0 wall=13.47s peak_total=3013 MiB (2.94 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T07:56:05Z] OK    arcwake W2x ACTIVSg2000 b64 r0
+[2026-12-18T07:56:05Z] START arcwake W2x ACTIVSg2000 b256 r0
+arcwake batch 0 (256 insts): t_wall=0.5186s (493.65 inst/s) t_setup=1.7267s
+arcwake batch 1 (256 insts): t_wall=0.5010s (510.95 inst/s) t_setup=1.7223s
+arcwake batch 2 (256 insts): t_wall=0.5151s (497.02 inst/s) t_setup=1.7141s
+arcwake batch 3 (256 insts): t_wall=0.5453s (469.42 inst/s) t_setup=1.6778s
+[VRAM] arcwake W2x ACTIVSg2000 b256 r0: rc=0 wall=10.35s peak_total=4098 MiB (4.00 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T07:56:15Z] OK    arcwake W2x ACTIVSg2000 b256 r0
+[2026-12-18T07:56:15Z] START arcwake W2x ACTIVSg2000 b1024 r0
+arcwake batch 0 (1024 insts): t_wall=1.6227s (631.06 inst/s) t_setup=6.9726s
+[VRAM] arcwake W2x ACTIVSg2000 b1024 r0: rc=0 wall=10.05s peak_total=8413 MiB (8.22 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T07:56:26Z] OK    arcwake W2x ACTIVSg2000 b1024 r0
+[2026-12-18T07:56:26Z] START arcwake W2x ACTIVSg10k b64 r0
+arcwake batch 0 (64 insts): t_wall=1.2328s (51.92 inst/s) t_setup=1.9124s
+arcwake batch 1 (64 insts): t_wall=1.2905s (49.59 inst/s) t_setup=1.8746s
+arcwake batch 2 (64 insts): t_wall=1.2243s (52.27 inst/s) t_setup=1.8670s
+arcwake batch 3 (64 insts): t_wall=1.2559s (50.96 inst/s) t_setup=1.8444s
+arcwake batch 4 (64 insts): t_wall=1.2901s (49.61 inst/s) t_setup=1.8419s
+arcwake batch 5 (64 insts): t_wall=1.2685s (50.45 inst/s) t_setup=1.8370s
+arcwake batch 6 (64 insts): t_wall=1.2695s (50.41 inst/s) t_setup=1.8452s
+arcwake batch 7 (64 insts): t_wall=1.3451s (47.58 inst/s) t_setup=1.8496s
+arcwake batch 8 (64 insts): t_wall=1.2767s (50.13 inst/s) t_setup=1.8554s
+arcwake batch 9 (64 insts): t_wall=1.2995s (49.25 inst/s) t_setup=1.8778s
+arcwake batch 10 (64 insts): t_wall=1.2712s (50.34 inst/s) t_setup=1.8519s
+arcwake batch 11 (64 insts): t_wall=1.3441s (47.62 inst/s) t_setup=1.8413s
+arcwake batch 12 (64 insts): t_wall=1.2908s (49.58 inst/s) t_setup=1.8559s
+arcwake batch 13 (64 insts): t_wall=1.2569s (50.92 inst/s) t_setup=1.8411s
+arcwake batch 14 (64 insts): t_wall=1.2249s (52.25 inst/s) t_setup=1.8377s
+arcwake batch 15 (64 insts): t_wall=1.3773s (46.47 inst/s) t_setup=1.8835s
+[VRAM] arcwake W2x ACTIVSg10k b64 r0: rc=0 wall=55.79s peak_total=4242 MiB (4.14 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T07:57:24Z] OK    arcwake W2x ACTIVSg10k b64 r0
+[2026-12-18T07:57:24Z] START arcwake W2x ACTIVSg10k b256 r0
+arcwake batch 0 (256 insts): t_wall=2.5250s (101.39 inst/s) t_setup=7.5944s
+arcwake batch 1 (256 insts): t_wall=2.5912s (98.80 inst/s) t_setup=7.4353s
+arcwake batch 2 (256 insts): t_wall=2.4698s (103.65 inst/s) t_setup=7.5002s
+arcwake batch 3 (256 insts): t_wall=2.5356s (100.96 inst/s) t_setup=7.4705s
+[VRAM] arcwake W2x ACTIVSg10k b256 r0: rc=0 wall=45.62s peak_total=8390 MiB (8.19 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T07:58:13Z] OK    arcwake W2x ACTIVSg10k b256 r0
+[2026-12-18T07:58:13Z] START arcwake W2x ACTIVSg10k b512 r0
+arcwake batch 0 (512 insts): t_wall=4.0498s (126.42 inst/s) t_setup=15.0547s
+arcwake batch 1 (512 insts): t_wall=4.2005s (121.89 inst/s) t_setup=14.9912s
+[VRAM] arcwake W2x ACTIVSg10k b512 r0: rc=0 wall=43.97s peak_total=14041 MiB (13.71 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T07:58:58Z] OK    arcwake W2x ACTIVSg10k b512 r0
+[2026-12-18T07:58:58Z] START arcwake W2x ACTIVSg10k b1024 r0
+arcwake batch 0 (1024 insts): t_wall=7.7325s (132.43 inst/s) t_setup=30.4768s
+[VRAM] arcwake W2x ACTIVSg10k b1024 r0: rc=0 wall=44.02s peak_total=25311 MiB (24.72 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T07:59:45Z] OK    arcwake W2x ACTIVSg10k b1024 r0
+[2026-12-18T07:59:45Z] START arcwake W2x ACTIVSg200 b64 r1
+arcwake batch 0 (64 insts): t_wall=0.0328s (1954.08 inst/s) t_setup=0.0383s
+arcwake batch 1 (64 insts): t_wall=0.0327s (1956.03 inst/s) t_setup=0.0382s
+arcwake batch 2 (64 insts): t_wall=0.0306s (2090.03 inst/s) t_setup=0.0397s
+arcwake batch 3 (64 insts): t_wall=0.0250s (2561.31 inst/s) t_setup=0.0375s
+arcwake batch 4 (64 insts): t_wall=0.0273s (2343.37 inst/s) t_setup=0.0375s
+arcwake batch 5 (64 insts): t_wall=0.0369s (1732.41 inst/s) t_setup=0.0364s
+arcwake batch 6 (64 insts): t_wall=0.0264s (2420.73 inst/s) t_setup=0.0374s
+arcwake batch 7 (64 insts): t_wall=0.0285s (2248.84 inst/s) t_setup=0.0376s
+arcwake batch 8 (64 insts): t_wall=0.0273s (2343.55 inst/s) t_setup=0.0374s
+arcwake batch 9 (64 insts): t_wall=0.0342s (1870.04 inst/s) t_setup=0.0385s
+arcwake batch 10 (64 insts): t_wall=0.0340s (1882.54 inst/s) t_setup=0.0366s
+arcwake batch 11 (64 insts): t_wall=0.0329s (1944.85 inst/s) t_setup=0.0367s
+arcwake batch 12 (64 insts): t_wall=0.0295s (2170.35 inst/s) t_setup=0.0376s
+arcwake batch 13 (64 insts): t_wall=0.0385s (1664.25 inst/s) t_setup=0.0390s
+arcwake batch 14 (64 insts): t_wall=0.0272s (2351.32 inst/s) t_setup=0.0375s
+arcwake batch 15 (64 insts): t_wall=0.0298s (2149.30 inst/s) t_setup=0.0417s
+[VRAM] arcwake W2x ACTIVSg200 b64 r1: rc=0 wall=1.60s peak_total=2753 MiB (2.69 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T07:59:47Z] OK    arcwake W2x ACTIVSg200 b64 r1
+[2026-12-18T07:59:47Z] START arcwake W2x ACTIVSg200 b256 r1
+arcwake batch 0 (256 insts): t_wall=0.0395s (6480.31 inst/s) t_setup=0.1495s
+arcwake batch 1 (256 insts): t_wall=0.0396s (6458.82 inst/s) t_setup=0.1487s
+arcwake batch 2 (256 insts): t_wall=0.0370s (6922.19 inst/s) t_setup=0.1460s
+arcwake batch 3 (256 insts): t_wall=0.0390s (6570.86 inst/s) t_setup=0.1480s
+[VRAM] arcwake W2x ACTIVSg200 b256 r1: rc=0 wall=1.25s peak_total=2833 MiB (2.77 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T07:59:48Z] OK    arcwake W2x ACTIVSg200 b256 r1
+[2026-12-18T07:59:48Z] START arcwake W2x ACTIVSg200 b1024 r1
+arcwake batch 0 (1024 insts): t_wall=0.0911s (11242.18 inst/s) t_setup=0.5998s
+[VRAM] arcwake W2x ACTIVSg200 b1024 r1: rc=0 wall=1.12s peak_total=3147 MiB (3.07 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T07:59:50Z] OK    arcwake W2x ACTIVSg200 b1024 r1
+[2026-12-18T07:59:50Z] START arcwake W2x ACTIVSg500 b64 r1
+arcwake batch 0 (64 insts): t_wall=0.3177s (201.47 inst/s) t_setup=0.0868s
+arcwake batch 1 (64 insts): t_wall=0.2031s (315.17 inst/s) t_setup=0.0873s
+arcwake batch 2 (64 insts): t_wall=0.3340s (191.60 inst/s) t_setup=0.0843s
+arcwake batch 3 (64 insts): t_wall=0.3519s (181.88 inst/s) t_setup=0.0838s
+arcwake batch 4 (64 insts): t_wall=0.5094s (125.65 inst/s) t_setup=0.0862s
+arcwake batch 5 (64 insts): t_wall=0.2327s (274.99 inst/s) t_setup=0.0853s
+arcwake batch 6 (64 insts): t_wall=0.2289s (279.62 inst/s) t_setup=0.0835s
+arcwake batch 7 (64 insts): t_wall=0.3375s (189.65 inst/s) t_setup=0.0842s
+arcwake batch 8 (64 insts): t_wall=0.2071s (309.07 inst/s) t_setup=0.0838s
+arcwake batch 9 (64 insts): t_wall=0.2122s (301.55 inst/s) t_setup=0.0862s
+arcwake batch 10 (64 insts): t_wall=0.4051s (157.97 inst/s) t_setup=0.0835s
+arcwake batch 11 (64 insts): t_wall=0.3810s (167.98 inst/s) t_setup=0.0847s
+arcwake batch 12 (64 insts): t_wall=0.4609s (138.87 inst/s) t_setup=0.0859s
+arcwake batch 13 (64 insts): t_wall=0.2317s (276.22 inst/s) t_setup=0.0854s
+arcwake batch 14 (64 insts): t_wall=0.4161s (153.81 inst/s) t_setup=0.0841s
+arcwake batch 15 (64 insts): t_wall=0.3237s (197.74 inst/s) t_setup=0.0847s
+[VRAM] arcwake W2x ACTIVSg500 b64 r1: rc=0 wall=7.17s peak_total=2793 MiB (2.73 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T07:59:57Z] OK    arcwake W2x ACTIVSg500 b64 r1
+[2026-12-18T07:59:57Z] START arcwake W2x ACTIVSg500 b256 r1
+arcwake batch 0 (256 insts): t_wall=0.5150s (497.05 inst/s) t_setup=0.3586s
+arcwake batch 1 (256 insts): t_wall=0.6492s (394.31 inst/s) t_setup=0.3463s
+arcwake batch 2 (256 insts): t_wall=0.5307s (482.37 inst/s) t_setup=0.3483s
+arcwake batch 3 (256 insts): t_wall=0.5668s (451.69 inst/s) t_setup=0.3414s
+[VRAM] arcwake W2x ACTIVSg500 b256 r1: rc=0 wall=4.31s peak_total=2980 MiB (2.91 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T08:00:01Z] OK    arcwake W2x ACTIVSg500 b256 r1
+[2026-12-18T08:00:01Z] START arcwake W2x ACTIVSg500 b1024 r1
+arcwake batch 0 (1024 insts): t_wall=0.9727s (1052.70 inst/s) t_setup=1.3954s
+[VRAM] arcwake W2x ACTIVSg500 b1024 r1: rc=0 wall=3.01s peak_total=3691 MiB (3.60 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T08:00:05Z] OK    arcwake W2x ACTIVSg500 b1024 r1
+[2026-12-18T08:00:05Z] START arcwake W2x ACTIVSg2000 b64 r1
+arcwake batch 0 (64 insts): t_wall=0.3119s (205.18 inst/s) t_setup=0.4271s
+arcwake batch 1 (64 insts): t_wall=0.3230s (198.17 inst/s) t_setup=0.4180s
+arcwake batch 2 (64 insts): t_wall=0.3090s (207.14 inst/s) t_setup=0.4129s
+arcwake batch 3 (64 insts): t_wall=0.3216s (199.01 inst/s) t_setup=0.4173s
+arcwake batch 4 (64 insts): t_wall=0.3202s (199.90 inst/s) t_setup=0.4232s
+arcwake batch 5 (64 insts): t_wall=0.3222s (198.63 inst/s) t_setup=0.4094s
+arcwake batch 6 (64 insts): t_wall=0.3175s (201.55 inst/s) t_setup=0.4121s
+arcwake batch 7 (64 insts): t_wall=0.3186s (200.85 inst/s) t_setup=0.4147s
+arcwake batch 8 (64 insts): t_wall=0.3202s (199.91 inst/s) t_setup=0.4127s
+arcwake batch 9 (64 insts): t_wall=0.3189s (200.71 inst/s) t_setup=0.4104s
+arcwake batch 10 (64 insts): t_wall=0.3225s (198.46 inst/s) t_setup=0.4122s
+arcwake batch 11 (64 insts): t_wall=0.3079s (207.84 inst/s) t_setup=0.4166s
+arcwake batch 12 (64 insts): t_wall=0.3120s (205.12 inst/s) t_setup=0.4186s
+arcwake batch 13 (64 insts): t_wall=0.3203s (199.79 inst/s) t_setup=0.4221s
+arcwake batch 14 (64 insts): t_wall=0.3265s (195.99 inst/s) t_setup=0.4252s
+arcwake batch 15 (64 insts): t_wall=0.3232s (198.03 inst/s) t_setup=0.4169s
+[VRAM] arcwake W2x ACTIVSg2000 b64 r1: rc=0 wall=13.30s peak_total=3109 MiB (3.04 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T08:00:19Z] OK    arcwake W2x ACTIVSg2000 b64 r1
+[2026-12-18T08:00:19Z] START arcwake W2x ACTIVSg2000 b256 r1
+arcwake batch 0 (256 insts): t_wall=0.4759s (537.97 inst/s) t_setup=1.7023s
+arcwake batch 1 (256 insts): t_wall=0.4668s (548.43 inst/s) t_setup=1.6586s
+arcwake batch 2 (256 insts): t_wall=0.4835s (529.46 inst/s) t_setup=1.6436s
+arcwake batch 3 (256 insts): t_wall=0.5069s (504.99 inst/s) t_setup=1.6533s
+[VRAM] arcwake W2x ACTIVSg2000 b256 r1: rc=0 wall=10.10s peak_total=4181 MiB (4.08 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T08:00:30Z] OK    arcwake W2x ACTIVSg2000 b256 r1
+[2026-12-18T08:00:30Z] START arcwake W2x ACTIVSg2000 b1024 r1
+arcwake batch 0 (1024 insts): t_wall=1.5292s (669.65 inst/s) t_setup=6.8286s
+[VRAM] arcwake W2x ACTIVSg2000 b1024 r1: rc=0 wall=9.80s peak_total=8501 MiB (8.30 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T08:00:41Z] OK    arcwake W2x ACTIVSg2000 b1024 r1
+[2026-12-18T08:00:41Z] START arcwake W2x ACTIVSg10k b64 r1
+arcwake batch 0 (64 insts): t_wall=1.1842s (54.05 inst/s) t_setup=1.9021s
+arcwake batch 1 (64 insts): t_wall=1.2085s (52.96 inst/s) t_setup=1.8937s
+arcwake batch 2 (64 insts): t_wall=1.1820s (54.15 inst/s) t_setup=1.8845s
+arcwake batch 3 (64 insts): t_wall=1.2536s (51.05 inst/s) t_setup=1.8617s
+arcwake batch 4 (64 insts): t_wall=1.2639s (50.64 inst/s) t_setup=1.8707s
+arcwake batch 5 (64 insts): t_wall=1.2560s (50.95 inst/s) t_setup=1.8654s
+arcwake batch 6 (64 insts): t_wall=1.2560s (50.96 inst/s) t_setup=1.8919s
+arcwake batch 7 (64 insts): t_wall=1.3102s (48.85 inst/s) t_setup=1.8708s
+arcwake batch 8 (64 insts): t_wall=1.2427s (51.50 inst/s) t_setup=1.8652s
+arcwake batch 9 (64 insts): t_wall=1.2898s (49.62 inst/s) t_setup=1.8801s
+arcwake batch 10 (64 insts): t_wall=1.2546s (51.01 inst/s) t_setup=1.8845s
+arcwake batch 11 (64 insts): t_wall=1.3214s (48.43 inst/s) t_setup=1.8586s
+arcwake batch 12 (64 insts): t_wall=1.2468s (51.33 inst/s) t_setup=1.8668s
+arcwake batch 13 (64 insts): t_wall=1.2487s (51.25 inst/s) t_setup=1.8664s
+arcwake batch 14 (64 insts): t_wall=1.2167s (52.60 inst/s) t_setup=1.8760s
+arcwake batch 15 (64 insts): t_wall=1.3423s (47.68 inst/s) t_setup=1.8933s
+[VRAM] arcwake W2x ACTIVSg10k b64 r1: rc=0 wall=55.51s peak_total=4190 MiB (4.09 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T08:01:38Z] OK    arcwake W2x ACTIVSg10k b64 r1
+[2026-12-18T08:01:38Z] START arcwake W2x ACTIVSg10k b256 r1
+arcwake batch 0 (256 insts): t_wall=2.5429s (100.67 inst/s) t_setup=7.4952s
+arcwake batch 1 (256 insts): t_wall=2.4894s (102.84 inst/s) t_setup=7.5733s
+arcwake batch 2 (256 insts): t_wall=2.6366s (97.09 inst/s) t_setup=7.5201s
+arcwake batch 3 (256 insts): t_wall=2.5243s (101.41 inst/s) t_setup=7.4649s
+[VRAM] arcwake W2x ACTIVSg10k b256 r1: rc=0 wall=45.66s peak_total=8391 MiB (8.19 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T08:02:27Z] OK    arcwake W2x ACTIVSg10k b256 r1
+[2026-12-18T08:02:27Z] START arcwake W2x ACTIVSg10k b512 r1
+arcwake batch 0 (512 insts): t_wall=4.0761s (125.61 inst/s) t_setup=15.2340s
+arcwake batch 1 (512 insts): t_wall=4.3281s (118.30 inst/s) t_setup=15.0823s
+[VRAM] arcwake W2x ACTIVSg10k b512 r1: rc=0 wall=44.21s peak_total=14042 MiB (13.71 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T08:03:12Z] OK    arcwake W2x ACTIVSg10k b512 r1
+[2026-12-18T08:03:12Z] START arcwake W2x ACTIVSg10k b1024 r1
+arcwake batch 0 (1024 insts): t_wall=7.2568s (141.11 inst/s) t_setup=30.5423s
+[VRAM] arcwake W2x ACTIVSg10k b1024 r1: rc=0 wall=43.56s peak_total=25312 MiB (24.72 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T08:03:59Z] OK    arcwake W2x ACTIVSg10k b1024 r1
+[2026-12-18T08:03:59Z] START arcwake W2x ACTIVSg200 b64 r2
+arcwake batch 0 (64 insts): t_wall=0.0397s (1612.01 inst/s) t_setup=0.0399s
+arcwake batch 1 (64 insts): t_wall=0.0317s (2021.99 inst/s) t_setup=0.0376s
+arcwake batch 2 (64 insts): t_wall=0.0359s (1784.13 inst/s) t_setup=0.0363s
+arcwake batch 3 (64 insts): t_wall=0.0251s (2546.75 inst/s) t_setup=0.0373s
+arcwake batch 4 (64 insts): t_wall=0.0272s (2355.75 inst/s) t_setup=0.0460s
+arcwake batch 5 (64 insts): t_wall=0.0292s (2194.17 inst/s) t_setup=0.0372s
+arcwake batch 6 (64 insts): t_wall=0.0304s (2104.87 inst/s) t_setup=0.0375s
+arcwake batch 7 (64 insts): t_wall=0.0324s (1976.03 inst/s) t_setup=0.0364s
+arcwake batch 8 (64 insts): t_wall=0.0316s (2024.93 inst/s) t_setup=0.0376s
+arcwake batch 9 (64 insts): t_wall=0.0263s (2433.60 inst/s) t_setup=0.0384s
+arcwake batch 10 (64 insts): t_wall=0.0289s (2216.55 inst/s) t_setup=0.0367s
+arcwake batch 11 (64 insts): t_wall=0.0386s (1657.85 inst/s) t_setup=0.0366s
+arcwake batch 12 (64 insts): t_wall=0.0284s (2254.17 inst/s) t_setup=0.0391s
+arcwake batch 13 (64 insts): t_wall=0.0291s (2199.09 inst/s) t_setup=0.0369s
+arcwake batch 14 (64 insts): t_wall=0.0272s (2350.13 inst/s) t_setup=0.0374s
+arcwake batch 15 (64 insts): t_wall=0.0281s (2276.07 inst/s) t_setup=0.0363s
+[VRAM] arcwake W2x ACTIVSg200 b64 r2: rc=0 wall=1.63s peak_total=2754 MiB (2.69 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T08:04:00Z] OK    arcwake W2x ACTIVSg200 b64 r2
+[2026-12-18T08:04:00Z] START arcwake W2x ACTIVSg200 b256 r2
+arcwake batch 0 (256 insts): t_wall=0.0442s (5786.45 inst/s) t_setup=0.1533s
+arcwake batch 1 (256 insts): t_wall=0.0388s (6605.52 inst/s) t_setup=0.1484s
+arcwake batch 2 (256 insts): t_wall=0.0416s (6157.49 inst/s) t_setup=0.1503s
+arcwake batch 3 (256 insts): t_wall=0.0375s (6833.39 inst/s) t_setup=0.1460s
+[VRAM] arcwake W2x ACTIVSg200 b256 r2: rc=0 wall=1.24s peak_total=2833 MiB (2.77 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T08:04:02Z] OK    arcwake W2x ACTIVSg200 b256 r2
+[2026-12-18T08:04:02Z] START arcwake W2x ACTIVSg200 b1024 r2
+arcwake batch 0 (1024 insts): t_wall=0.0943s (10858.49 inst/s) t_setup=0.6017s
+[VRAM] arcwake W2x ACTIVSg200 b1024 r2: rc=0 wall=1.09s peak_total=3147 MiB (3.07 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T08:04:03Z] OK    arcwake W2x ACTIVSg200 b1024 r2
+[2026-12-18T08:04:03Z] START arcwake W2x ACTIVSg500 b64 r2
+arcwake batch 0 (64 insts): t_wall=0.3331s (192.15 inst/s) t_setup=0.0889s
+arcwake batch 1 (64 insts): t_wall=0.1978s (323.49 inst/s) t_setup=0.0861s
+arcwake batch 2 (64 insts): t_wall=0.3452s (185.41 inst/s) t_setup=0.0863s
+arcwake batch 3 (64 insts): t_wall=0.3683s (173.76 inst/s) t_setup=0.0842s
+arcwake batch 4 (64 insts): t_wall=0.5346s (119.71 inst/s) t_setup=0.0852s
+arcwake batch 5 (64 insts): t_wall=0.2375s (269.53 inst/s) t_setup=0.0855s
+arcwake batch 6 (64 insts): t_wall=0.2333s (274.36 inst/s) t_setup=0.0848s
+arcwake batch 7 (64 insts): t_wall=0.3417s (187.30 inst/s) t_setup=0.0854s
+arcwake batch 8 (64 insts): t_wall=0.2227s (287.39 inst/s) t_setup=0.0844s
+arcwake batch 9 (64 insts): t_wall=0.1966s (325.47 inst/s) t_setup=0.0851s
+arcwake batch 10 (64 insts): t_wall=0.4225s (151.46 inst/s) t_setup=0.0841s
+arcwake batch 11 (64 insts): t_wall=0.3845s (166.43 inst/s) t_setup=0.0848s
+arcwake batch 12 (64 insts): t_wall=0.4828s (132.56 inst/s) t_setup=0.0841s
+arcwake batch 13 (64 insts): t_wall=0.2387s (268.13 inst/s) t_setup=0.0867s
+arcwake batch 14 (64 insts): t_wall=0.4543s (140.89 inst/s) t_setup=0.0853s
+arcwake batch 15 (64 insts): t_wall=0.3424s (186.91 inst/s) t_setup=0.0862s
+[VRAM] arcwake W2x ACTIVSg500 b64 r2: rc=0 wall=7.31s peak_total=2793 MiB (2.73 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T08:04:11Z] OK    arcwake W2x ACTIVSg500 b64 r2
+[2026-12-18T08:04:11Z] START arcwake W2x ACTIVSg500 b256 r2
+arcwake batch 0 (256 insts): t_wall=0.4879s (524.74 inst/s) t_setup=0.3441s
+arcwake batch 1 (256 insts): t_wall=0.6476s (395.33 inst/s) t_setup=0.3390s
+arcwake batch 2 (256 insts): t_wall=0.5379s (475.88 inst/s) t_setup=0.3409s
+arcwake batch 3 (256 insts): t_wall=0.6046s (423.43 inst/s) t_setup=0.3404s
+[VRAM] arcwake W2x ACTIVSg500 b256 r2: rc=0 wall=4.30s peak_total=2981 MiB (2.91 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T08:04:15Z] OK    arcwake W2x ACTIVSg500 b256 r2
+[2026-12-18T08:04:15Z] START arcwake W2x ACTIVSg500 b1024 r2
+arcwake batch 0 (1024 insts): t_wall=0.9688s (1056.93 inst/s) t_setup=1.3817s
+[VRAM] arcwake W2x ACTIVSg500 b1024 r2: rc=0 wall=2.89s peak_total=3693 MiB (3.61 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T08:04:20Z] OK    arcwake W2x ACTIVSg500 b1024 r2
+[2026-12-18T08:04:20Z] START arcwake W2x ACTIVSg2000 b64 r2
+arcwake batch 0 (64 insts): t_wall=0.3213s (199.22 inst/s) t_setup=0.4378s
+arcwake batch 1 (64 insts): t_wall=0.3239s (197.58 inst/s) t_setup=0.4214s
+arcwake batch 2 (64 insts): t_wall=0.3110s (205.78 inst/s) t_setup=0.4195s
+arcwake batch 3 (64 insts): t_wall=0.3247s (197.10 inst/s) t_setup=0.4130s
+arcwake batch 4 (64 insts): t_wall=0.3211s (199.29 inst/s) t_setup=0.4188s
+arcwake batch 5 (64 insts): t_wall=0.3226s (198.41 inst/s) t_setup=0.4116s
+arcwake batch 6 (64 insts): t_wall=0.3218s (198.86 inst/s) t_setup=0.4144s
+arcwake batch 7 (64 insts): t_wall=0.3209s (199.42 inst/s) t_setup=0.4230s
+arcwake batch 8 (64 insts): t_wall=0.3205s (199.67 inst/s) t_setup=0.4157s
+arcwake batch 9 (64 insts): t_wall=0.3186s (200.90 inst/s) t_setup=0.4136s
+arcwake batch 10 (64 insts): t_wall=0.3261s (196.28 inst/s) t_setup=0.4139s
+arcwake batch 11 (64 insts): t_wall=0.3096s (206.75 inst/s) t_setup=0.4119s
+arcwake batch 12 (64 insts): t_wall=0.3151s (203.08 inst/s) t_setup=0.4172s
+arcwake batch 13 (64 insts): t_wall=0.3235s (197.81 inst/s) t_setup=0.4162s
+arcwake batch 14 (64 insts): t_wall=0.3201s (199.94 inst/s) t_setup=0.4112s
+arcwake batch 15 (64 insts): t_wall=0.3231s (198.05 inst/s) t_setup=0.4160s
+[VRAM] arcwake W2x ACTIVSg2000 b64 r2: rc=0 wall=13.40s peak_total=3110 MiB (3.04 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T08:04:33Z] OK    arcwake W2x ACTIVSg2000 b64 r2
+[2026-12-18T08:04:33Z] START arcwake W2x ACTIVSg2000 b256 r2
+arcwake batch 0 (256 insts): t_wall=0.4834s (529.54 inst/s) t_setup=1.7146s
+arcwake batch 1 (256 insts): t_wall=0.4688s (546.11 inst/s) t_setup=1.6737s
+arcwake batch 2 (256 insts): t_wall=0.5087s (503.25 inst/s) t_setup=1.6642s
+arcwake batch 3 (256 insts): t_wall=0.4949s (517.27 inst/s) t_setup=1.6599s
+[VRAM] arcwake W2x ACTIVSg2000 b256 r2: rc=0 wall=10.22s peak_total=4182 MiB (4.08 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T08:04:44Z] OK    arcwake W2x ACTIVSg2000 b256 r2
+[2026-12-18T08:04:44Z] START arcwake W2x ACTIVSg2000 b1024 r2
+arcwake batch 0 (1024 insts): t_wall=1.5182s (674.50 inst/s) t_setup=6.8093s
+[VRAM] arcwake W2x ACTIVSg2000 b1024 r2: rc=0 wall=9.87s peak_total=8501 MiB (8.30 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T08:04:55Z] OK    arcwake W2x ACTIVSg2000 b1024 r2
+[2026-12-18T08:04:55Z] START arcwake W2x ACTIVSg10k b64 r2
+arcwake batch 0 (64 insts): t_wall=1.1793s (54.27 inst/s) t_setup=1.9017s
+arcwake batch 1 (64 insts): t_wall=1.2156s (52.65 inst/s) t_setup=1.8676s
+arcwake batch 2 (64 insts): t_wall=1.1775s (54.35 inst/s) t_setup=1.8629s
+arcwake batch 3 (64 insts): t_wall=1.2852s (49.80 inst/s) t_setup=1.8546s
+arcwake batch 4 (64 insts): t_wall=1.2654s (50.58 inst/s) t_setup=1.8453s
+arcwake batch 5 (64 insts): t_wall=1.2606s (50.77 inst/s) t_setup=1.8450s
+arcwake batch 6 (64 insts): t_wall=1.2301s (52.03 inst/s) t_setup=1.8443s
+arcwake batch 7 (64 insts): t_wall=1.3168s (48.60 inst/s) t_setup=1.8588s
+arcwake batch 8 (64 insts): t_wall=1.2466s (51.34 inst/s) t_setup=1.8529s
+arcwake batch 9 (64 insts): t_wall=1.2864s (49.75 inst/s) t_setup=1.8629s
+arcwake batch 10 (64 insts): t_wall=1.2317s (51.96 inst/s) t_setup=1.8638s
+arcwake batch 11 (64 insts): t_wall=1.3205s (48.47 inst/s) t_setup=1.8421s
+arcwake batch 12 (64 insts): t_wall=1.2726s (50.29 inst/s) t_setup=1.8447s
+arcwake batch 13 (64 insts): t_wall=1.2302s (52.03 inst/s) t_setup=1.8370s
+arcwake batch 14 (64 insts): t_wall=1.2265s (52.18 inst/s) t_setup=1.8513s
+arcwake batch 15 (64 insts): t_wall=1.3612s (47.02 inst/s) t_setup=1.8408s
+[VRAM] arcwake W2x ACTIVSg10k b64 r2: rc=0 wall=55.24s peak_total=4190 MiB (4.09 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T08:05:53Z] OK    arcwake W2x ACTIVSg10k b64 r2
+[2026-12-18T08:05:53Z] START arcwake W2x ACTIVSg10k b256 r2
+arcwake batch 0 (256 insts): t_wall=2.4445s (104.72 inst/s) t_setup=7.5121s
+arcwake batch 1 (256 insts): t_wall=2.5540s (100.23 inst/s) t_setup=7.4440s
+arcwake batch 2 (256 insts): t_wall=2.4284s (105.42 inst/s) t_setup=7.3971s
+arcwake batch 3 (256 insts): t_wall=2.6292s (97.37 inst/s) t_setup=7.4174s
+[VRAM] arcwake W2x ACTIVSg10k b256 r2: rc=0 wall=45.18s peak_total=8391 MiB (8.19 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T08:06:40Z] OK    arcwake W2x ACTIVSg10k b256 r2
+[2026-12-18T08:06:40Z] START arcwake W2x ACTIVSg10k b512 r2
+arcwake batch 0 (512 insts): t_wall=4.0088s (127.72 inst/s) t_setup=15.2373s
+arcwake batch 1 (512 insts): t_wall=4.0665s (125.91 inst/s) t_setup=14.9841s
+[VRAM] arcwake W2x ACTIVSg10k b512 r2: rc=0 wall=43.88s peak_total=14042 MiB (13.71 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T08:07:26Z] OK    arcwake W2x ACTIVSg10k b512 r2
+[2026-12-18T08:07:26Z] START arcwake W2x ACTIVSg10k b1024 r2
+arcwake batch 0 (1024 insts): t_wall=8.5069s (120.37 inst/s) t_setup=30.6484s
+[VRAM] arcwake W2x ACTIVSg10k b1024 r2: rc=0 wall=44.77s peak_total=25312 MiB (24.72 GiB) peak_compute=0 MiB (0.00 GiB)
+[2026-12-18T08:08:13Z] OK    arcwake W2x ACTIVSg10k b1024 r2
